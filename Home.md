@@ -3,17 +3,14 @@
 <br />
 <div align="center">
   
-<h3 align="center">Dora the Mug Finder</h3>
+<h3 align="center">Dora the Mug Finder Wiki</h3>
 
   <a href="https://github.com/andrefdre/Dora_the_mug_finder_SAVI">
     <img src="https://github.com/andrefdre/Dora_the_mug_finder_SAVI/blob/main/Docs/logo.svg" alt="Logo" width="80" height="80">
   </a>
 
   <p align="center">
-    Consists on the implementation of a deep neural network to classify objects collected from 3D models or RGB-D cameras
-    <br />
-    <a href="https://github.com/andrefdre/Dora_the_mug_finder_SAVI"><strong>Explore the docs »</strong></a>
-    <br />
+    Here you can find more information on how to install all the requirements and how to run the code with a higher level of detail
     <br />
     <a href="https://github.com/andrefdre/Dora_the_mug_finder_SAVI">View Demo</a>
     ·
