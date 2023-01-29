@@ -66,4 +66,3 @@ If you want to use this library with other cameras such Asus Xtion Pro and Prime
 ```
 sudo apt-get install ros-noetic-openni2-launch   
 ```
-## Package
