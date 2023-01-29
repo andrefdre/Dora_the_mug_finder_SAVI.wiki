@@ -64,6 +64,6 @@ sudo apt-get install ros-noetic-openni-launch
 ```
 If you want to use this library with other cameras such Asus Xtion Pro and Primesense Carmine, you must install OpenNI2:
 ```
-sudo apt-get install ros-<version>-openni2-launch   
+sudo apt-get install ros-noetic-openni2-launch   
 ```
 ## Package
