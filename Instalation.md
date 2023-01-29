@@ -1,4 +1,5 @@
 ## ROS
+To install and configure your ROS environment, we recommend you to see the installation guide present in the [ROS.org](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment). For this project, we use the ROS Noetic distribution. You can see [here](http://wiki.ros.org/noetic/Installation/Ubuntu) on how to install and configure this specific distribution.
 
 ## Kinect
 
