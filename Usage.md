@@ -57,7 +57,7 @@ Now, when launching, you need to define the `bag` variable and the `bag_name` as
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> bag:=true bag_name:=<your_bag_file_name>
 ```
-By default, the bag file name is `kinect_complete`, but if you gave another name, then just tell it to the launch file by substituting the `<your_bag_file_name>´ with the name of your bag file.
+By default, the bag file name is `kinect_complete`, but if you gave another name, then just tell it to the launch file by substituting the `<your_bag_file_name>` with the name of your bag file.
 
 To initialize RViz, use the argument `rviz`:
 ```
