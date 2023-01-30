@@ -14,6 +14,7 @@ rosbag record camera/depth_registered/image_raw camera/depth_registered/camera_i
 ``` 
 rosbag info kinect.bag 
 ```
+# How to play the recorded bag file
 
 Start camera:
 ```
