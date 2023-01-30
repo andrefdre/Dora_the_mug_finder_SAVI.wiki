@@ -6,7 +6,7 @@
 
 ### Initialize Kinect mode
 It is possible to use a Kinect camera for real time objects detection. After installing the necessary libraries, just plug in the camera. 
-Then, at the launch you need to define the kinect argument, like this:
+Then, at the launch you need to define the `kinect` argument, like this:
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch fn:=<folder name> mn:=<model name> kinect:=true
 ```
