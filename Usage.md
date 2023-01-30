@@ -3,7 +3,7 @@
 ## Detect and classify objects
 
 ## Usage
-The main launch commands and args are visible in the README, but there are also a few extras that are meant to simplify the usage. 
+The main launch commands and args are visible in the [README](https://github.com/andrefdre/Dora_the_mug_finder_SAVI/blob/main/README.md), but there are also a few extras that are meant to simplify the usage. 
 
 It's possible to add the argument `rqt_graph` to initialize RosGraph, setting it to true:
 ```
