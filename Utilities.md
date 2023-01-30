@@ -1,4 +1,6 @@
-# How to save a bag file
+# Record and play a bag file
+
+## How to save a bag file.
 
 Start the device:
 
@@ -15,7 +17,7 @@ Get information about the recorded bag file:
 ``` 
 rosbag info kinect.bag 
 ```
-# How to play the recorded bag file
+## How to play the recorded bag file
 
 Start camera:
 ```
