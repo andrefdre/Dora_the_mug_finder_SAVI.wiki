@@ -2,6 +2,17 @@
 
 ## Detect and classify objects
 
+## Usage
+
+It's possible to add the argument __*rqt_graph*__ to initialize RosGraph, setting it to true:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> rqt_graph:=true
+```
+It's also possible to add the argument __*audio*__ to initialize audio describing the objects, setting it to true:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> audio:=true
+```
+Where the <folder_name> and <model_name> should be replaced by a name for the model previously set while training. 
 ## Kinect
 
 ### Initialize Kinect mode
@@ -22,3 +33,8 @@ Now, when launching, you need to define the `bag` variable and the `bag_name` as
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> bag:=true bag_name:=<your_bag_file_name>
 ```
 By default, the bag file name is `kinect_complete`, but if you gave another name, then just tell it to the launch file as previous mentioned.
+
+To initialize RViz, use the argument __*rviz*__:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> rviz:=true
+```
