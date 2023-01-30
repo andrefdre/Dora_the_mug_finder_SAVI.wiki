@@ -26,7 +26,7 @@ If you want to visualize extracted images run:
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> visualize:=True
 ```
 
-## Usage
+## Other usage options
 The main launch commands and args are visible in the [README](https://github.com/andrefdre/Dora_the_mug_finder_SAVI/blob/main/README.md) and in the previous section, but there are also a few extras that are meant to simplify the usage. 
 
 It's possible to add the argument `rqt_graph` to initialize RosGraph, setting it to true:
