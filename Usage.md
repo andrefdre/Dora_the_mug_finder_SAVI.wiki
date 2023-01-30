@@ -4,7 +4,7 @@ To Train the model, run the code:
 rosrun dora_the_mug_finder_bringup model_train.py -fn <folder_name> -mn <model_name> -n_epochs 50 -batch_size 256 -c 0
 ```
 
-Where the __*<folder_name>*__ and __*<model_name>*__  should be replaced by the names you want to give. 
+Where the `<folder_name>` and `<model_name>`  should be replaced by the names you want to give. 
 
 Here you can control the number of epochs you want the train to do with the `-n_epochs`, as well as the batch size with `-batch_size`. 
 The `-c` is the number of cuda device.
@@ -19,7 +19,7 @@ To run the detector with a previous trained model run the code:
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name>
 ```
-Where the __*<folder_name>*__ and __*<model_name>*__ should be replaced by the names for the folder and model previously set while training. 
+Where the `<folder_name>` and `<model_name>` should be replaced by the names for the folder and model previously set while training. 
 
 If you want to visualize extracted images run:
 ```
