@@ -10,7 +10,7 @@ Here you can control the number of epochs you want the train to do with the `-n_
 The `-c` is the number of cuda device.
 
 There are also a few arguments of the model train script that you can see by doing the `-h` when executing the script. 
-You can pre-visualize the dataset using `-p`; visualize the loss during the train with `-v`; define loss value as stop criteria with `-loss`, being the default value 0.01; as well as define a learning rate of the model by adding `-lr`, being the default value 0.01. 
+You can pre-visualize the dataset using `-p`; visualize the loss during the train with `-v`; define loss value as stop criteria with `-loss <value>`, being the default value 0.01; as well as define a learning rate of the model by adding `-lr <value>`, being the default value 0.01. 
 
 At any moment you can exit the training and the next time you launch, you can resume it.
 
