@@ -2,8 +2,9 @@
 
 ## Detect and classify objects
 
-## Initiate Kinect
+## Kinect
 
+### Initialize Kinect mode
 It is possible to use a Kinect camera for real time objects detection. After installing the necessary libraries, just plug in the camera. 
 Then, at the launch you need to define the kinect argument, like this:
 ```
@@ -13,3 +14,11 @@ After that, in the interface select the Kinect option:
 
 ![interface](https://user-images.githubusercontent.com/113982087/215345687-5e914fe5-5842-487c-b01e-4b678ea28fee.png)
 
+### Initialize bag file mode
+
+It's also possible to use a previously recorded bag file of an RGBD camera for object detection with our project. First, make sure the bagfile is stored inside the **__rosbag__** folder that's inside Dora.
+Now, when launching, you need to define the `bag` variable and the `bag_name` as well, like this:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> bag:=true bag_name:=<your_bag_file_name>
+```
+By default, the bag file name is `kinect_complete`, but if you gave another name, then just tell it to the launch file as previous mentioned.
