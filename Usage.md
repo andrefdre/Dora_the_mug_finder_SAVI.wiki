@@ -12,10 +12,25 @@ The `-c` is the number of cuda device.
 There are also a few arguments of the model train script that you can see by doing the `-h` when executing the script. 
 You can pre-visualize the dataset using `-p`; visualize the loss during the train with `-v`; define loss value as stop criteria with `-loss`, being the default value 0.01; as well as define a learning rate of the model by adding `-lr`, being the default value 0.01. 
 
+At any moment you can exit the training and the next time you launch, you can resume it.
+
 ## Detect and classify objects
+To run the detector with a previous trained model run the code:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name>
+```
+Where the __*<folder_name>*__ and __*<model_name>*__ should be replaced by a name for the model previously set while training. 
+If you want to visualize extracted images run:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> visualize:=True
+```
+It's also possible to add the argument __*audio*__ to initialize audio describing the objects, setting it to true:
+```
+roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> audio:=true
+```
 
 ## Usage
-The main launch commands and args are visible in the [README](https://github.com/andrefdre/Dora_the_mug_finder_SAVI/blob/main/README.md), but there are also a few extras that are meant to simplify the usage. 
+The main launch commands and args are visible in the [README](https://github.com/andrefdre/Dora_the_mug_finder_SAVI/blob/main/README.md) and in the previous section, but there are also a few extras that are meant to simplify the usage. 
 
 It's possible to add the argument `rqt_graph` to initialize RosGraph, setting it to true:
 ```
