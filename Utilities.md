@@ -11,6 +11,7 @@ Record the bag:
 ``` 
 rosbag record camera/depth_registered/image_raw camera/depth_registered/camera_info camera/rgb/image_raw camera/rgb/camera_info --duration=20s -O kinect
 ``` 
+Get information about the recorded bag file:
 ``` 
 rosbag info kinect.bag 
 ```
