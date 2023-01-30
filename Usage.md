@@ -19,14 +19,11 @@ To run the detector with a previous trained model run the code:
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name>
 ```
-Where the __*<folder_name>*__ and __*<model_name>*__ should be replaced by a name for the model previously set while training. 
+Where the __*<folder_name>*__ and __*<model_name>*__ should be replaced by the names for the folder and model previously set while training. 
+
 If you want to visualize extracted images run:
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> visualize:=True
-```
-It's also possible to add the argument __*audio*__ to initialize audio describing the objects, setting it to true:
-```
-roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> audio:=true
 ```
 
 ## Usage
@@ -36,11 +33,11 @@ It's possible to add the argument `rqt_graph` to initialize RosGraph, setting it
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> rqt_graph:=true
 ```
+
 It's also possible to add the argument `audio` to initialize audio describing the objects, setting it to true:
 ```
 roslaunch dora_the_mug_finder_bringup dora_bringup.launch mn:=<model_name> fn:=<folder_name> audio:=true
-```
-Where the <folder_name> and <model_name> should be replaced by a name for the model previously set while training. 
+``` 
 ## Kinect
 
 ### Initialize Kinect mode
